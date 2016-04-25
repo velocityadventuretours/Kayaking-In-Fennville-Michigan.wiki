@@ -1,4 +1,5 @@
 ![Kayaking ](https://qph.is.quoracdn.net/main-qimg-c694ad4e52a5dc646851a98cd2810966?convert_to_webp=true)
+
 Lake Michigan is one of the most beautiful places in the northern America. Especially the eastern coastline is very famous for sandy beaches and amazing water sports. The surrounding area of cozy little town of Saugatuck is famous for kayaking; it is also hailed as the most popular budget tourist destination throughout the United States. The reasonable kayak tour price in Saugatuck, Michigan attracts thousands of tourists; mainly young students and millennial generation from all over the country. 
 
 The entire area offers affordable bed and breakfast with traditional northern hospitality. Right from typical northern bed and breakfast to high end hotels you can choose a place to stay from variety of options. Likewise you will find typical low brow food courts as well as ethnic dining outlets located all over this place serving anything from local cuisine to international dishes. Reaching Saugatuck and nearby towns of Fennville and South Haven is really easy since it is well connected by rail, road and air.
